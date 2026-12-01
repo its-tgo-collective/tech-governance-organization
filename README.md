@@ -40,6 +40,7 @@ The TGO is the institutional arm. It is an independent, civil-society-funded net
 *   **Anti-Capture:** Funded only by civil society (caps, KYC) to prevent corporate lobbying.
 *   **Positive Incentives:** Rewards compliance through supply chain prioritization and resource sharing.
 *   **Multi-Eye Principle:** Ensures transparency through adversarial auditing.
+*   **Financial & Smart Contract Governance:** The TGO does not just govern the physical infrastructure. It also provides the Multi-Signature governance for the `ITSRoyaltyEngine` Smart Contracts, ensuring fair and decentralized investment models for creators.
 *   *See the `TGO_Concept.md` and `Strategic_Pitch.md` files for details.*
 
 ## Why this exists
