@@ -175,13 +175,12 @@ The TGO is the institutional reference. But a rulebook is only as strong as its 
 *   **Automated Sanctions:** Smart Contracts immediately sanction violations financially, relieving the TGO of lengthy court proceedings.
 *   **Biography Fragment (Aura):** The ITS protects works by binding them cryptographically to the creator. The TGO recognizes this seal as the official standard.
 By integrating the ITS into TGO standards, a closed ecosystem is created: The TGO certifies actors using the ITS, and the ITS enforces TGO rules.
-    *   **Biography Fragment (Aura):** The ITS protects works by binding them cryptographically to the creator. The TGO recognizes this seal as the official standard. By integrating the ITS into TGO standards, a closed ecosystem is created: The TGO certifies actors using the ITS, and the ITS enforces TGO rules.
 
 ### 3.8.1 The On-Chain Enforcer (Smart Contracts)
 The TGO does not only certify hardware (Z6), it also governs the on-chain enforcement layer. The TGO recognizes the Smart Contract Suite published in the ITS repository as the official standard for creator funding and project governance. 
 *   **Multi-Signature Control:** All sanctions (Freeze, Penalty) within the `ITSRoyaltyEngine` require a TGO multi-signature (threshold 5/9) via the `ITSTGOGovernance` contract. 
 *   **No Single Point of Failure:** This ensures that no single entity (not even the founder) can arbitrarily freeze a project or drain funds without consensus. The TGO acts as the decentralized judge.
-*   
+
 ### 3.9 The Physical Sentinel (DNS-Mesh)
 The TGO's governance does not stop at the digital layer; it extends into the physical world through 6G ISAC (Integrated Sensing and Communication). 
 The TGO maintains the **Authorized Sensing Registry**. Unauthorized sensors that attempt to track, profile, or monitor individuals without consent are identified via RF-Fingerprinting and neutralized by the **Do-Not-Sense Mesh (DNS-Mesh)**. 
