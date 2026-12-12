@@ -19,3 +19,16 @@ To train defenders (Blue Team) and test the system without risking real data, th
 
 ## 4. Distributed Execution Audit
 No single node can execute a critical command. Before execution, the command fragments are sent to a random quorum of independent nodes. Only when the Zero-Knowledge-Proofs match the Immutable Core Intent is the command assembled in the TEE and executed.
+
+## The Legal Asymmetry of the Cyber Range
+
+We eliminate the "lone genius" defense. 
+
+Historically, hackers who breached critical infrastructure (like hospitals, power grids, or government servers) claimed they were just "testing security," acting out of curiosity, or exposing flaws. The legal gray area allowed them to operate with relative impunity.
+
+By establishing the **TGO Cyber Range**—a legal, 1:1 digital twin of the ecosystem where security researchers can legally attack, test, and be financially rewarded for finding vulnerabilities—we create a permanent legal asymmetry:
+
+*   **If you test on the Cyber Range:** You are an ally. You are protected by the TGO, your identity is hidden (Aura), and you are paid handsomely via Smart Contracts.
+*   **If you attack the Live System:** You can no longer claim curiosity. You ignored the legal, paid alternative. The TGO and state authorities will treat you with the full force of the law. Your malicious intent is proven by the simple fact that you bypassed the legal arena to cause real harm.
+
+**We take away the excuse of the attacker.** The Cyber Range is the line between ethical research and cyber terrorism.
