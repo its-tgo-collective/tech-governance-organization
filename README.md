@@ -1,9 +1,9 @@
 # Individual Tech Seal (ITS) & Tech-Governance-Organization (TGO)
+**The Institutional Guardian for a Sovereign Digital Future**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24055640.svg)](https://doi.org/10.5281/zenodo.24055640) (ITS Concept DOI) 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24056813.svg)](https://doi.org/10.5281/zenodo.24056813) (TGO Concept DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24056813.svg)](https://doi.org/10.5281/zenodo.24056813)
 
-**Status:** Release v1.3.0 — Hardened & Aligned
+**Status:** Release v1.4.0 — Hardened, Governance-Aligned & Cyber Range Ready
 **License for this Text (Concept):** CC0 1.0 Universal (Public Domain)
 **License for Protected Works (Application):** ITS Public License v1.1 (See `LICENSE` file)
 
@@ -40,8 +40,16 @@ The TGO is the institutional arm. It is an independent, civil-society-funded net
 *   **Anti-Capture:** Funded only by civil society (caps, KYC) to prevent corporate lobbying.
 *   **Positive Incentives:** Rewards compliance through supply chain prioritization and resource sharing.
 *   **Multi-Eye Principle:** Ensures transparency through adversarial auditing.
-*   **Financial & Smart Contract Governance:** The TGO does not just govern the physical infrastructure. It also provides the Multi-Signature governance for the `ITSRoyaltyEngine` Smart Contracts, ensuring fair and decentralized investment models for creators.
 *   *See the `TGO_Concept.md` and `Strategic_Pitch.md` files for details.*
+
+## 🔥 New Strategic Frameworks (Release v1.4.0)
+
+We have expanded the TGO with critical frameworks for the future of global security and innovation:
+
+*   📄 **[THE_IDEA_ECONOMY.md](THE_IDEA_ECONOMY.md)** — How we decouple the creator of an idea from the execution. Impact-based royalties ensure that the visionary gets paid based on the actual positive impact of their idea.
+*   ⚖️ **[INFRASTRUCTURE_MANIFESTO.md](INFRASTRUCTURE_MANIFESTO.md)** — The declaration that IT is public infrastructure. Includes the mechanism for public shaming of "Free-Riders" (Big Tech corporations refusing to fund security).
+*   🎯 **[CYBER_RANGE_AND_WALLET_E...](CYBER_RANGE_AND_WALLET_ECONOMY.md)** — The blueprint for the Cyber Range (a 1:1 legal digital twin for hackers to test attacks). Includes the Wallet Economy and the Glass Vault.
+*   🚀 **[TRANSITION_STRATEGY.md](TRANSITION_STRATEGY.md)** — The strategy for building the parallel system alongside the old infrastructure. Radical transparency about the costs and the migration window.
 
 ## Why this exists
 
