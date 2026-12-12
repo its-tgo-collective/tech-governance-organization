@@ -23,3 +23,16 @@ The TGO operates on absolute transparency. The Storage Chain will publicly log a
 
 ## 4. The Goal: Global Resilience
 By combining the ITS (technical enforcement of bounties) and the TGO (institutional enforcement of transparency), we create an immune system for the internet. A system where finding a vulnerability is the highest-paid, most respected job in IT, and protecting the infrastructure is a shared responsibility for all who profit from it.
+
+## The Legal Asymmetry of the Cyber Range
+
+We eliminate the "lone genius" defense. 
+
+Historically, hackers who breached critical infrastructure (like hospitals, power grids, or government servers) claimed they were just "testing security," acting out of curiosity, or exposing flaws. The legal gray area allowed them to operate with relative impunity.
+
+By establishing the **TGO Cyber Range**—a legal, 1:1 digital twin of the ecosystem where security researchers can legally attack, test, and be financially rewarded for finding vulnerabilities—we create a permanent legal asymmetry:
+
+*   **If you test on the Cyber Range:** You are an ally. You are protected by the TGO, your identity is hidden (Aura), and you are paid handsomely via Smart Contracts.
+*   **If you attack the Live System:** You can no longer claim curiosity. You ignored the legal, paid alternative. The TGO and state authorities will treat you with the full force of the law. Your malicious intent is proven by the simple fact that you bypassed the legal arena to cause real harm.
+
+**We take away the excuse of the attacker.** The Cyber Range is the line between ethical research and cyber terrorism.
