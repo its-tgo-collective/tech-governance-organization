@@ -176,8 +176,10 @@ The TGO is the institutional reference. But a rulebook is only as strong as its 
 *   **Biography Fragment (Aura):** The ITS protects works by binding them cryptographically to the creator. The TGO recognizes this seal as the official standard.
 By integrating the ITS into TGO standards, a closed ecosystem is created: The TGO certifies actors using the ITS, and the ITS enforces TGO rules.
 
-### 3.8.1 The On-Chain Enforcer (Smart Contracts)
-The TGO does not only certify hardware (Z6), it also governs the on-chain enforcement layer. The TGO recognizes the Smart Contract Suite published in the ITS repository as the official standard for creator funding and project governance. 
+### 3.8.1 The Cyber Range & Smart Contract Enforcement
+The TGO does not only certify hardware (Z6), it also governs the on-chain enforcement layer and operates the Cyber Range. The TGO recognizes the Smart Contract Suite published in the ITS repository as the official standard for creator funding and project governance.
+*   **The Cyber Range:** A 1:1 digital twin of the infrastructure. Ethical hackers can legally test attacks here. The TGO routes findings securely to the responsible entities.
+*   **Legal Asymmetry:** Hackers who attack the live system can no longer claim "research intent." The existence of the legal, paid Cyber Range proves malicious intent.
 *   **Multi-Signature Control:** All sanctions (Freeze, Penalty) within the `ITSRoyaltyEngine` require a TGO multi-signature (threshold 5/9) via the `ITSTGOGovernance` contract. 
 *   **No Single Point of Failure:** This ensures that no single entity (not even the founder) can arbitrarily freeze a project or drain funds without consensus. The TGO acts as the decentralized judge.
 
