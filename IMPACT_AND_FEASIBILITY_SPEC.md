@@ -1,8 +1,8 @@
 # TGO Impact, Feasibility & Neutral Evaluation Specification
 
-Status: Draft – Unreleased
-Baseline: TGO v1.5.0 (Concept DOI: 10.5281/zenodo.24056813)
-Date-Baseline: 2026-12-12
+Status: Released
+Baseline: TGO v1.6.0 (Concept DOI: 10.5281/zenodo.24056813)
+Date-Baseline: 2026-12-20
 
 ## 1. Purpose
 This specification defines how projects, ideas, data, and usage are evaluated
@@ -44,7 +44,7 @@ quorums).
 - Minority veto (>= 20% of hardware-bound members) suspends escalation,
 - Sortition and rotation of evaluators,
 - Public conflict-of-interest register and mandatory recusal,
-- Revolving-door bar (e.g. 24 months),
+- Revolving-door bar of twenty-four (24) months,
 - No secret committees: all votes, weights, and rationales on-chain and public,
 - Fork right remains available.
 
