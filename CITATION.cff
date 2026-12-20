@@ -1,17 +1,19 @@
 cff-version: 1.2.0
 message: "If you build on or critique this framework, please cite it as below."
 title: "TGO - Tech-Governance-Organization"
-type: generic
+type: misc
+authors:
+  - name: "The ITS-TGO Collective"
 version: 1.6.0
 doi: "10.5281/zenodo.24056813"
 date-released: "2026-12-20"
 license: CC0-1.0
 repository-code: "https://github.com/its-tgo-collective/tech-governance-organization"
 references:
-  - type: generic
-    title: "Individual Tech Seal - Specification (ITS)"
+  - type: software
+    title: "Individual Tech Seal (ITS) Framework"
     doi: "10.5281/zenodo.24055640"
-  - type: generic
+  - type: software
     title: "ITS Art & NFT Protocol"
     doi: "10.5281/zenodo.24093654"
   - type: software
