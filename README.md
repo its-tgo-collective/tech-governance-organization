@@ -67,3 +67,13 @@ The ITS and TGO provide a decentralized, autonomous licensing layer and a robust
 The concept text is CC0. You may use, modify, and redistribute it without restriction. If you build on it, you don't need to credit anyone — but a note is appreciated.
 
 If you use the ITS License for your own software or art, you are bound by the terms in the `LICENSE` file.
+
+## License
+
+- Concept and philosophical texts (e.g. MANIFESTO.md, ECOSYSTEM_MAP.md): CC0-1.0
+- Specifications, reference implementations, contracts, .seal and Z6 definitions:
+  ITS Public License v1.2.0 (see LICENSE.md)
+- Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no
+  trademark license granted
+
+See NOTICE.md for licensor identification, Core Intent, and contract addresses.
