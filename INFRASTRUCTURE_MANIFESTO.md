@@ -1,3 +1,12 @@
+---
+title: "The Infrastructure Manifesto: Why IT Protection is a Public Duty"
+version: "1.0.0 (Concept Text, Baseline TGO v1.6.0)"
+status: Strategic Manifesto
+license: CC0-1.0
+authors:
+  - name: The ITS-TGO Collective
+---
+
 # The Infrastructure Manifesto: Why IT Protection is a Public Duty
 
 ## 1. The Illusion of Corporate Security
