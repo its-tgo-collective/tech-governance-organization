@@ -1,3 +1,19 @@
+---
+title: TGO - Tech-Governance-Organization Concept
+version: 1.6.0
+status: Concept Text (CC0-1.0) – Baseline TGO v1.6.0
+date-released: 2026-12-20
+license: CC0-1.0 (concept text); ITS Public License v1.2.0 for operational specs and rules (see LICENSE.md and NOTICE.md)
+authors:
+  - name: The ITS-TGO Collective
+---
+
+# TGO Concept: Tech-Governance-Organization
+
+Version: 1.6.0 (Concept Text, CC0-1.0)  
+Baseline: TGO v1.6.0 (Concept DOI: 10.5281/zenodo.24056813)  
+Date-Baseline: 2026-12-20
+
 # Tech-Governance-Organization (TGO)
 **A Structured Concept for Independent Global Tech Governance**
 
