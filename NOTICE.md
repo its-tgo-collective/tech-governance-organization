@@ -10,6 +10,11 @@ EXECUTIVE_SUMMARY.md, THE_IDEA_ECONOMY.md, GLOBAL_STEWARDSHIP_PROTOCOL.md,
 CYBER_RANGE_AND_WALLET_ECONOMY.md, INFRASTRUCTURE_MANIFESTO.md,
 TRANSITION_STRATEGY.md, Strategic_Pitch.md) are released under CC0-1.0.
 
+## Record Identifiers
+
+- Version DOI (v1.6.0): 10.5281/zenodo.25455267
+- Concept DOI: 10.5281/zenodo.24056813
+
 ## 1. Licensor and legal identification (to be completed)
 
 - Original Creator: <name>
