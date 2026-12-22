@@ -2,7 +2,8 @@
 
 **The Institutional Guardian for a Fair Digital Future**
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24056813-blue)](https://doi.org/10.5281/zenodo.24056813)
+[![Version DOI](https://img.shields.io/badge/Version%20DOI-10.5281%2Fzenodo.25455267-blue)](https://doi.org/10.5281/zenodo.25455267)
+[![Concept DOI](https://img.shields.io/badge/Concept%20DOI-10.5281%2Fzenodo.24056813-lightgrey)](https://doi.org/10.5281/zenodo.24056813)
 
 Status: Release v1.6.0  
 License for Concept Text: CC0 1.0 Universal (Public Domain)  
@@ -106,3 +107,12 @@ terms in the `LICENSE.md` file.
 - Names "ITS", "TGO", "Aura", "Z6": trademarks of The ITS Collective; no trademark license granted
 
 See NOTICE.md for licensor identification, Core Intent, and contract addresses.
+
+## Resources
+
+- TGO v1.6.0 (Version DOI): [10.5281/zenodo.25455267](https://doi.org/10.5281/zenodo.25455267)
+- TGO Concept (Concept DOI, always latest): [10.5281/zenodo.24056813](https://doi.org/10.5281/zenodo.24056813)
+- Individual Tech Seal (ITS): [10.5281/zenodo.24055640](https://doi.org/10.5281/zenodo.24055640)
+- ITS Art & NFT Protocol: [10.5281/zenodo.24093654](https://doi.org/10.5281/zenodo.24093654)
+- DNS-Mesh: [10.5281/zenodo.24660460](https://doi.org/10.5281/zenodo.24660460)
+- NFO: [10.5281/zenodo.24698749](https://doi.org/10.5281/zenodo.24698749)
